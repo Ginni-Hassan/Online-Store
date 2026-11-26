@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Welcome back{% endblock %}
+{% block content %}
+<section class="login-layout">
+    <div class="login-art" aria-hidden="true"><div class="login-art-circle"></div><span>MAKE YOURSELF<br>AT HOME</span></div>
+    <div class="login-panel">
+        <p class="eyebrow">Your little corner</p>
+        <h1>Welcome <em>back.</em></h1>
+        <p>Sign in to pick up right where you left off.</p>
+        <form class="login-form" method="post">
+            {% csrf_token %}
+            {% if form.errors %}<p class="form-error" role="alert">That username and password didn't match. Please try again.</p>{% endif %}
+            {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+            <div class="form-field"><label for="{{ form.username.id_for_label }}">Username</label>{{ form.username }}</div>
+            <div class="form-field"><label for="{{ form.password.id_for_label }}">Password</label>{{ form.password }}</div>
+            <button class="button button-dark" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="login-footnote">New around here? <a href="{% url 'store' %}">Explore the shop</a></p>
+    </div>
+</section>
+{% endblock %}

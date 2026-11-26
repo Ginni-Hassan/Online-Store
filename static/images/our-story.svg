@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520">
+  <defs>
+    <linearGradient id="room" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#ede7dc"/>
+      <stop offset="1" stop-color="#d8d2c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="520" fill="url(#room)"/>
+  <circle cx="451" cy="101" r="68" fill="#d9a77f"/>
+  <path d="M0 0h248v307H0z" fill="#d8e0d6"/>
+  <path d="M124 0v307M0 154h248" stroke="#f6f1e7" stroke-width="15"/>
+  <path d="M248 0v308" stroke="#b5ac9c" stroke-width="8"/>
+  <path d="M0 352h600v168H0z" fill="#bea98f"/>
+  <rect x="57" y="254" width="480" height="23" rx="3" fill="#795d48"/>
+  <rect x="84" y="277" width="18" height="118" fill="#795d48"/>
+  <rect x="492" y="277" width="18" height="118" fill="#795d48"/>
+  <rect x="104" y="225" width="87" height="27" rx="3" fill="#a66f53"/>
+  <rect x="116" y="198" width="75" height="22" rx="3" fill="#eee2cd"/>
+  <rect x="132" y="169" width="59" height="24" rx="3" fill="#6f8064"/>
+  <path d="M284 212h112c0 34-18 50-56 50s-56-16-56-50" fill="#c77d5d"/>
+  <path d="M301 211v-39h77v39" fill="#cb8765"/>
+  <ellipse cx="339" cy="171" rx="39" ry="9" fill="#a86249"/>
+  <path d="M338 171c-4-42-34-62-44-99 25 14 42 36 49 61 10-37 33-58 58-72-4 34-24 55-48 75 29-20 53-22 75-18-22 19-48 31-78 30" fill="none" stroke="#748463" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M438 247v-68h57v68" fill="#dfc6a1"/>
+  <path d="M449 178c-19-30-14-55 0-77 19 24 20 48 10 75m13 1c1-32 18-52 43-67-2 28-14 48-37 67" fill="#77866a"/>
+  <path d="M0 397h600" stroke="#e7d8c4" stroke-width="4" opacity=".7"/>
+  <path d="M0 0h600v520H0z" fill="none" stroke="#fff9ee" stroke-opacity=".3" stroke-width="18"/>
+</svg>

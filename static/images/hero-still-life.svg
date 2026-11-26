@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 680">
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f0e9dc"/>
+      <stop offset="1" stop-color="#d8cbb8"/>
+    </linearGradient>
+    <linearGradient id="vase" x1="0" x2="1">
+      <stop stop-color="#d99470"/>
+      <stop offset="1" stop-color="#b66d50"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="680" fill="url(#wall)"/>
+  <circle cx="548" cy="142" r="92" fill="#d8a57e"/>
+  <path d="M355 680V356c0-112 91-203 203-203s162 91 162 203v324" fill="#a2aa8e"/>
+  <path d="M0 520h720v160H0z" fill="#c6ad90"/>
+  <path d="M0 520h720v13H0z" fill="#9d8269"/>
+  <ellipse cx="330" cy="520" rx="190" ry="25" fill="#94785f" opacity=".24"/>
+  <path d="M158 375c0-29 24-53 53-53h80c29 0 53 24 53 53v143H158z" fill="url(#vase)"/>
+  <path d="M240 325v-62h35v62" fill="#c88060"/>
+  <ellipse cx="258" cy="263" rx="18" ry="5" fill="#9c5e48"/>
+  <path d="M257 263c-4-78-63-111-77-166 34 18 67 53 81 96 10-66 44-105 88-132-7 54-41 97-74 133 45-36 91-39 127-33-36 30-81 48-130 46" fill="none" stroke="#687e61" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  <g fill="#c98568">
+    <circle cx="179" cy="99" r="15"/><circle cx="202" cy="88" r="13"/><circle cx="317" cy="139" r="15"/>
+  </g>
+  <g fill="#e4bd8c">
+    <circle cx="221" cy="117" r="12"/><circle cx="338" cy="125" r="11"/>
+  </g>
+  <rect x="432" y="456" width="195" height="23" rx="3" fill="#e9ddc9"/>
+  <rect x="451" y="430" width="176" height="22" rx="3" fill="#ab745b"/>
+  <rect x="468" y="405" width="159" height="21" rx="3" fill="#f3ead9"/>
+  <rect x="484" y="362" width="95" height="43" rx="19" fill="#f4ead8"/>
+  <rect x="495" y="348" width="73" height="19" rx="8" fill="#d9a782"/>
+  <path d="M507 347c-2-26 7-35 18-51m15 50c2-20 15-32 31-42m-43 43c-12-17-24-20-38-20" fill="none" stroke="#718064" stroke-linecap="round" stroke-width="5"/>
+  <path d="M0 533h720" stroke="#e1cfb7" stroke-width="3" opacity=".7"/>
+</svg>
